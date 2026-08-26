@@ -1,0 +1,32 @@
+# Government Document Digitization System
+
+## Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+## Virtual environment
+venv/
+.venv/
+env/
+
+## Environment variables / secrets
+.env
+
+## Data directories (large files, not for version control)
+data/
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+## OS
+Thumbs.db
+.DS_Store
+
+## Distribution
+dist/
+build/
+*.egg-info/
